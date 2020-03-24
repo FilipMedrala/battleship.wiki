@@ -23,4 +23,28 @@
 ## When player's ships are sunken the opponent wins. If both players' ships are sunken it's a draw.
 # 6. Assets
 ## List (no need for graphics in this basic document) what assets, in this case
-## images and audio files are needed
+## Images/textures
+## -	destroyer sprite (2 holes)
+## -	Submarine sprite (3 holes)
+## -	Cruiser sprite (4 holes)
+## -	Battleship sprite (5 holes)
+## -	Carrier sprite (6 holes)
+## -	Explosion sprites
+## -	Splash/miss sprite
+## -	Hit marker sprite
+## -	Miss marker sprite
+## -	Water texture/background
+## 
+## Video (optional)
+## -	Firing video (played when a player commits to firing)
+## -	Miss video (played when the player misses)
+## -	Hit video (played when the player lands a hit)
+## 
+## Sound
+## -	Cannon firing sound
+## -	Hit sound
+## -	Sunk sound
+## -	Miss sound
+## -	Ambient sea noise
+## -	Victory sound
+## -	Defeat sound
