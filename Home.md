@@ -1,8 +1,8 @@
 # 1. Team and Title Details
 ## -Filip Medrala
-##-Alex Richardson
-##-Jonathon Saxton
-##Battleship game.
+## -Alex Richardson
+## -Jonathon Saxton
+## Battleship game.
 # 2. Overview of the gameplay
 ## A very short description of the story, target platform, visual style and audio style.
 # 3. Game screens and flow
