@@ -1,5 +1,6 @@
 # 1. Team and Title Details
 ## -Filip Medrala
+## -Will Taylor
 ## -Alex Richardson
 ## -Jonathon Saxton
 ## Battleship game.
