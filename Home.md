@@ -17,4 +17,4 @@
 ## a player move, what is a legal move, and so on.
 # 6. Assets
 ## List (no need for graphics in this basic document) what assets, in this case
-images and audio files are needed
+## images and audio files are needed
