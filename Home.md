@@ -10,6 +10,7 @@
 -Will Taylor
 -Alex Richardson
 -Jonathon Saxton
+
 Battleship game.
 ## 2. Overview of the gameplay:
 It's a strategy guessing game for two players. It is played on ruled grids with concealed ships of each player. Each round players call shot positions until someone's fleet is destroyed.
