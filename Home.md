@@ -5,7 +5,7 @@
 ## -Jonathon Saxton
 ## Battleship game.
 # 2. Overview of the gameplay
-## Game is player on four grids, each player has two grids. One to place player's ships and record enemie's shots and the other one for keeping a record of own shots.
+## Game is played on four grids, each player has two grids. One to place player's ships and record oppontent's shots and the other one for keeping a record of own shots.
 ## On the beginning each player disreectly arranges their ships. Each sheep occupies consecutive number of square on the grid, arranged vertically or horizontally . Each ship's size and life number is determined by their type.
 ## Ships can't overlap on each other and the number of each type of ships is specified in game rules.
 # 3. Game screens and flow
