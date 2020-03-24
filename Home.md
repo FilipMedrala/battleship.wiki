@@ -5,6 +5,11 @@
 ## -Jonathon Saxton
 ## Battleship game.
 # 2. Overview of the gameplay
+## A very short description of the story, target platform, visual style and audio style.
+## It's a strategy guessing game for two players. It is played on ruled grids with concealed ships of each player. Each round players call shot positions until someone's fleet is destroyed.
+## Originally, the game was played with paper and pancil. Later on the game was released as a board game, video game or an app for smart devices.
+## On board and paper battleship is a 2D game with no sounds. In latter releases board games and video games were provided with 3D models, sounds, animations and more advanced mechanics and rules to enrich the gameplay.
+##
 # 3. Game screens and flow
 ## Show the basic screens of the game and how a player can get between each.
 ## For example, show the intro/splash screen, main menu, options, in-game, highscore, closing credits, etc.
