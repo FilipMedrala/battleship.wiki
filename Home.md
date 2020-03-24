@@ -6,6 +6,9 @@
 ## Battleship game.
 # 2. Overview of the gameplay
 ## A very short description of the story, target platform, visual style and audio style.
+## Game is player on four grids, each player has two grids. One to place player's ships and record enemie's shots and the other one for keeping a record of own shots.
+## On the beginning each player disreectly arranges their ships. Each sheep occupies consecutive number of square on the grid, arranged vertically or horizontally . Each ship's size and life number is determined by their type.
+## Ships can't overlap on each other and the number of each type of ships is specified in game rules.
 # 3. Game screens and flow
 ## Show the basic screens of the game and how a player can get between each.
 ## For example, show the intro/splash screen, main menu, options, in-game, highscore, closing credits, etc.
