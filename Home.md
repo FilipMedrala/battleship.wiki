@@ -1,5 +1,8 @@
 # 1. Team and Title Details
-## Note who is in your team and the title of the game.
+## -Filip Medrala
+-Alex Richardson
+-Jonathon Saxton
+Battleship game.
 # 2. Overview of the gameplay
 ## A very short description of the story, target platform, visual style and audio style.
 # 3. Game screens and flow
