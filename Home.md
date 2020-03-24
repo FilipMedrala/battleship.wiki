@@ -39,6 +39,7 @@ Images/textures
 -	Hit marker sprite
 -	Miss marker sprite
 -	Water texture/background 
+
 Video (optional)
 -	Firing video (played when a player commits to firing)
 -	Miss video (played when the player misses)
