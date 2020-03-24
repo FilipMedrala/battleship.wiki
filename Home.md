@@ -33,12 +33,12 @@
 -	Hit marker sprite
 -	Miss marker sprite
 -	Water texture/background 
-Video (optional)
+## Video (optional)
 -	Firing video (played when a player commits to firing)
 -	Miss video (played when the player misses)
 -	Hit video (played when the player lands a hit)
 
-Sound
+## Sound
 -	Cannon firing sound
 -	Hit sound
 -	Sunk sound
