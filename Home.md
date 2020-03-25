@@ -36,8 +36,23 @@ The main menu just consists of 5 buttons, 4 of which lead to other game screens.
 All game screens but the Play option has a back-button present. This button is in the bottom left of the screen. It will bring players back to the main menu. The Play option will bring users into a game, they will go back the main menu upon completing the game.
 
 ## 4. User Interface:
-For any of the screens you have noted, describe the details. Be particular for the
-in- game interaction the player does.
+The main menu is constructed from a few key elements, with the interactive menu listed on the left hand side. The presented options are…
+-	Start
+-	Options
+-	High scores
+-	Credits
+-	Exit
+
+Start leads to the game screen which is comprised of a grid for the players hit/misses, marked by red hit markers and white miss markers. The top of  the screen depicts who’s turn it is. The user then selects a grid cell and presses the fire button to commit to firing. 
+
+Options presents the user with a variety of options to customise their gameplay experience with options such as sound and difficulty. Sound is placed on a slider and difficulty on a radio button. 
+
+High scores displays a list of the previously acquired high scores of this game they are displayed .
+
+Credits displays the names of the developers who worked on the title.
+
+Exit closes the application, removing the player from the game.
+
 ## 5. Gameplay:
 Game is played on four grids, each player has two grids. One to place player's ships and record oppontent's shots and the other one for keeping a record of own shots.
 On the beginning each player disreectly arranges their ships. Each sheep occupies consecutive number of square on the grid, arranged vertically or horizontally . Each ship's size and life number is determined by their type.
