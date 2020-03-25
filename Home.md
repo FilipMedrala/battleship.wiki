@@ -3,7 +3,7 @@
 # 3. Game screens and flow
 # 4. User Interface
 # 5. Gameplay
-[# 6. Assets](https://github.com/FilipMedrala/battleship/wiki#6-assets-1)
+# [6. Assets](https://github.com/FilipMedrala/battleship/wiki#6-assets)
 # 7. Genre
 # 8. Platform
 
