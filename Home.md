@@ -11,7 +11,7 @@
 [## 1. Team and Title Details:
 -Filip Medrala
 -Alex Richardson
--Jonathon Saxton](# 1. Team and Title Details)
+-Jonathon Saxton](#1. Team and Title Details)
 
 Battleship game.
 ## 2. Overview of the gameplay:
