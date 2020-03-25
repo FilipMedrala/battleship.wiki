@@ -1,5 +1,5 @@
-# 1. Team and Title Details
-# 2. Overview of the gameplay
+# [1. Team and Title Details](https://github.com/FilipMedrala/battleship/wiki#1-team-and-title-details-1)
+# [2. Overview of the gameplay](https://github.com/FilipMedrala/battleship/wiki/Home/_edit#2-overview-of-the-gameplay-1)
 # 3. Game screens and flow
 # 4. User Interface
 # 5. Gameplay
