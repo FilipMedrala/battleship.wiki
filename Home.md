@@ -1,4 +1,8 @@
-(# 1. Team and Title Details)
+(# 1. Team and Title Details)[ ## 1. Team and Title Details:
+-Filip Medrala
+-Alex Richardson
+-Jonathon Saxton ]
+
 # 2. Overview of the gameplay
 # 3. Game screens and flow
 # 4. User Interface
