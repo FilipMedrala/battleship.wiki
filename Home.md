@@ -1,11 +1,11 @@
 # [1. Team and Title Details](https://github.com/FilipMedrala/battleship/wiki#1-team-and-title-details-1)
 # [2. Overview of the gameplay](https://github.com/FilipMedrala/battleship/wiki#2-overview-of-the-gameplay-1)
-# 3. Game screens and flow
-# 4. User Interface
-# 5. Gameplay
+# [3. Game screens and flow](https://github.com/FilipMedrala/battleship/wiki#3-game-screens-and-flow-1
+# [4. User Interface](https://github.com/FilipMedrala/battleship/wiki#4-user-interface-1)
+# [5. Gameplay](https://github.com/FilipMedrala/battleship/wiki#5-gameplay-1)
 # [6. Assets](https://github.com/FilipMedrala/battleship/wiki#6-assets-1)
-# 7. Genre
-# 8. Platform
+# [7. Genre](https://github.com/FilipMedrala/battleship/wiki#7-genre-1)
+# [8. Platform](https://github.com/FilipMedrala/battleship/wiki#8-platform-1)
 
 ## 1. Team and Title Details:
 -Filip Medrala
