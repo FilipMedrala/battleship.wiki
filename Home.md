@@ -1,9 +1,11 @@
-# 1. Team and Title Details.
-# 2. Overview of the gameplay.
-# 3. Game screens and flow.
-# 4. User Interface.
-# 5. Gameplay.
-# 6. Assets.
+# 1. Team and Title Details
+# 2. Overview of the gameplay
+# 3. Game screens and flow
+# 4. User Interface
+# 5. Gameplay
+# 6. Assets
+# 7. Genre
+# 8. Platform
 
 ## 1. Team and Title Details:
 -Filip Medrala
@@ -54,3 +56,6 @@ Sound
 -	Ambient sea noise
 -	Victory sound
 -	Defeat sound
+## 7. Genre
+Battleship is a turn-based strategy game, modelled after the classic battleships board game.
+## 8. Platform
