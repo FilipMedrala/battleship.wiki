@@ -1,7 +1,4 @@
-(# 1. Team and Title Details)[ ## 1. Team and Title Details:
--Filip Medrala
--Alex Richardson
--Jonathon Saxton ]
+# 1. Team and Title Details
 
 # 2. Overview of the gameplay
 # 3. Game screens and flow
@@ -11,10 +8,10 @@
 # 7. Genre
 # 8. Platform
 
-[ ## 1. Team and Title Details:
+[## 1. Team and Title Details:
 -Filip Medrala
 -Alex Richardson
--Jonathon Saxton ]
+-Jonathon Saxton](# 1. Team and Title Details)
 
 Battleship game.
 ## 2. Overview of the gameplay:
