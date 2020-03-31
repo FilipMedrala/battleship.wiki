@@ -1,5 +1,7 @@
 1.run.sh – Shell Script responsible for running the program
+
 2.build.sh – Shell Script responsible for building the program
+
 3.clean.sh – Shell Script responsible for removing all previous commands and outputs
 4.contributors – text file with a list of contributors
 5.out – text file with an error message
