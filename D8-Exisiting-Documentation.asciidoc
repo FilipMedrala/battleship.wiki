@@ -1,0 +1,19 @@
+# Summary 
+
+Battleships has lots of exiting documentation. This in the form of comments which explain some of the larger functions and subs. Comments come in the form large multi-line comments and small single line ones. The single line comments which come in the of 1 single quotation mark(') often appear in the sub or function to explain a specific if, case or function call which is useful for understanding the functionality of the program. By contrast the large comments which come in the of 3 single quotation marks(''') always appear to the start of large functions and subs. They appear to use a XML format. Each of these comments follow a format
+
+<summary> Summaries the propose of the function or sub
+
+<value> Description of publicly accessible object instance variable (If present)
+
+<param name="VARIABLENAME"> Description of parameter (If present)
+
+<returns> Description of what the function returns (If function is present)
+
+<remarks> Any relevant remarks (optional)
+
+
+Some of the smaller functions and subs lack any documentation, however I believe this is reasonable as they are often short and the name alone seems to adequately describes it's propose
+
+# Conclusion 
+Overall I believe that the documentation in the form of comments seems to be somewhat comprehensive, as each process is broken and explained logically
