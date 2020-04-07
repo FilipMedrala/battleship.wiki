@@ -1,4 +1,4 @@
-##Contents
+## Contents
 * [Team and Title Details](https://github.com/FilipMedrala/battleship/wiki#1-team-and-title-details-1)
 * [Overview of the gameplay](https://github.com/FilipMedrala/battleship/wiki#2-overview-of-the-gameplay-1)
 * [Game screens and flow](https://github.com/FilipMedrala/battleship/wiki#3-game-screens-and-flow-1)
