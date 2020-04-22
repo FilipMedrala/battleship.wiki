@@ -6,9 +6,9 @@ There was literally no BUG, FIXME or TODO comments found in the entire code base
 
 ## BUGS
 
-It appears that the UI and click detection is quite misaligned on the ship placement interface aka Deploying
+1.It appears that the UI and click detection is quite misaligned on the ship placement interface aka Deploying
 
-It seems that the bug would be present in the HandleDeploymentInput() sub between Lines 40 and 75 in DeploymentController.vb
+2. On the interface where you input a name for a score the textbox needs to be extended
 
 ## TODO
 
