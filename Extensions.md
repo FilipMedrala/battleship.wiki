@@ -1,3 +1,5 @@
 # Post some ideas below  
 
-A win screen with a new song which plays in the background 
+Mute Audio Button on the main menu
+
+Display player hit and miss average on the High score screen 
