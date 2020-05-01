@@ -8,7 +8,7 @@ There was literally no BUG, FIXME or TODO comments found in the entire code base
 
 1. It appears that the UI and click detection is quite misaligned on the ship placement interface aka Deploying (Fixed!)
 
-2. On the interface where you input a name for a score the textbox needs to be extended
+2. The deployment controller Up/Down Left/Right button will not change once the Left/Right button has been clicked (Fixed!)
 
 ## TODO
 
